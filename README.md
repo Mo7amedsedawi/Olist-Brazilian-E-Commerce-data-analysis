@@ -9,8 +9,7 @@ This project focuses on analyzing real commercial data from **Olist**, a Brazili
 * **Git/GitHub:** Version control and portfolio documentation.
 
 ## Dashboard Snapshot 📸
-
-
+<img width="1181" height="648" alt="visualization" src="https://github.com/user-attachments/assets/fb943c4d-b0d8-44b5-8a17-6983402d197d" />
 
 ## 📈 Key Insights & Business Recommendations
 
